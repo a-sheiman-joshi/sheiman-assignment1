@@ -105,6 +105,27 @@ The datasets required for the activities are included in their respective PPT fo
 
 This repository is submitted as part of the assignment requirements.
 
+# Assignment Submission
+
+This repository contains the completed activities and exercises from PPT1 to PPT9.
+
+## Contents
+
+- PPT1 – Completed activities
+- PPT2 – Completed activities
+- PPT3 – Completed activities
+- PPT4 – Completed activities
+- PPT5 – Completed activities
+- PPT6 – Completed activities
+- PPT7 – Completed activities
+- PPT8 – Completed activities
+- PPT9 – Completed activities
+
+All required assignment files and supporting datasets are included in their respective folders.
+
+## Submission
+
+This repository is submitted for academic evaluation.
 
 **Sheiman Joshi**
 
